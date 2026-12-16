@@ -3,7 +3,7 @@ layout: page
 title: CV
 published: true
 ---
-[CV]({{ site.baseurl }}/public/cv.pdf "Curriculum Vitae") (Updated November 8, 2026)
+[CV]({{ site.baseurl }}/public/cv.pdf "Curriculum Vitae") (Updated December 16, 2026)
 
 ## Publications
 
